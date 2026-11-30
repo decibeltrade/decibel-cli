@@ -17,7 +17,7 @@
     "inquirer": "^9.2.23",
     "isomorphic-ws": "^5.0.0",
     "ws": "^8.23.0",
-    "zod": "^3.25.62"
+    "zod": "^4.6.6"
   },
   "description": "Command-line interface for trading on Decibel",
   "devDependencies": {
